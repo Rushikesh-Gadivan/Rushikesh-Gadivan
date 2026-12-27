@@ -1,13 +1,23 @@
-<h1 align="center">Hi 👋, I'm Rushikesh</h1>
+<h1 align="center">Hi 👋, I'm Rushikesh Gadivan</h1>
 <h3 align="center">Aspiring Java Developer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rushikesh-gadivan&label=Profile%20views&color=0e75b6&style=flat" alt="rushikesh-gadivan" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rushikesh-gadivan" alt="rushikesh-gadivan" /></a> </p>
 
-- 🌱 I’m currently learning **Springboot**
+- 🌱 I’m currently learning **Spring Boot, JDBC and Java Collections Framework**
+
+- 👯 I’m looking to collaborate on **Beginner-Friendly Java Projects**
+
+- 🤝 I’m looking for help with **ava Development, OOP Concepts, SQL, JDBC and Spring Boot**
+
+- 👨‍💻 All of my projects are available at [https://github.com/Rushikesh-Gadivan](https://github.com/Rushikesh-Gadivan)
+
+- 💬 Ask me about **Core Java, OOP Concepts, Java Programming and SQL**
 
 - 📫 How to reach me **rushikeshgadivan@gmail.com**
+
+- ⚡ Fun fact **I enjoy turning ideas into code and solving problems through programming! 💻**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
